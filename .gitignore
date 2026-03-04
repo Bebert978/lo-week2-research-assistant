@@ -1,0 +1,9 @@
+# Variables d'environnement (clés API)
+.env
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Claude Code
+.claude/
